@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>A aventura do pergaminho perdido</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="zero.jpg" alt="">
+            <img src="cenario-passo0.png" alt="">
+            <p>Você é um famoso explorador conhecido como, “o Rato”. O telefone toca. A notícia que - o Pergaminho de Chronos - desapareceu!
+Qual seu primeiro passo?</p>
+            <button class="btn-proximo" data-proximo="1">viajar pelas montanhas sussurrantes</button>
+            <button class="btn-proximo" data-proximo="2">atravessar a floresta sombria</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>As montanhas são traçoeiras. Você encontra uma passarela estreita, mal assombrada por lendas de ventos que falam.
+Oque você vai fazer?</p>
+            <button class="btn-proximo" data-proximo="3">tentar negociar com os “espirítos”</button>
+            <button class="btn-proximo" data-proximo="4">Ignorar as lendas</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>A floresta é densa e cheia de sons estranhos. Você encontra um grupo de guias locais, mais eles parecem desconfiados.
+Oque você vai fazer</p>
+            <button class="btn-proximo" data-proximo="5">contratar os guias</button>
+            <button class="btn-proximo" data-proximo="6">tentar encontrar seu própio caminho</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>Os espirítos deixaram você passar e você avista um lago.</p>
+            <button class="btn-proximo" data-proximo="7">Você vai até o lago</button>
+        </div>
+         <div class="passo" id="passo-4">
+            <p>Você ignorou, e os espirítos dos ventos vieram atrás de você.
+Você morreu.</p>
+</div>
+ <div class="passo" id="passo-5">
+            <p>Você não sabe a rota, e pergunta para um guia local. Ele te dirige para um lago</p>
+            <button class="btn-proximo" data-proximo="7">Você vai até o lago</button>
+        </div>
+ <div class="passo" id="passo-6">
+            <p>Você não sabe oque fazer é melhor seguir a trilha do lado direito que te levará para um lugar com uma caverna</p>
+            <button class="btn-proximo" data-proximo="8">Você vai até a caverna</button>
+        </div>
+        <div class="passo" id="passo-7">
+            <p>No lago, a busca pelo pergaminho perdido se intensifica. Você se depara com uma rua bifurcada.</p>
+            <button class="btn-proximo" data-proximo="9">seguir pela rua à esquerda</button>
+            <button class="btn-proximo" data-proximo="10">Seguir pela rua à direita</button>
+        </div>
+<div class="passo" id="passo-8">
+            <p>Dentro da caverna você a vista um urso hibernando, você tenta não fazer barulho, mais ele acorda. Você morreu.</p>
+        </div>
+         <div class="passo" id="passo-9">
+            <p>A rua à esquerda leva você a uma cachoeira escondida com inscrições antigas que revelam  um baú.</p>
+            <button class="btn-proximo" data-proximo="11">abrir o baú</button>
+        </div>
+         <div class="passo" id="passo-10">
+            <p>A rua à direita termina em uma área que parece um labirinto. A rua de volta se desfez, você está perdido</p>
+            <button class="btn-proximo" data-proximo="11">tentar retomar</button>
+        </div>
+          </div>
+         <div class="passo" id="passo-11">
+            <p>Sua curiosidade fala mais alto, e o nervosismo toma conta, e você decide abrir o baú. Uma forte luz sai de dentro. Parabéns você encontrou o pergaminho.</p>
+        </div>
+          <div class="passo" id="passo-12">
+            <p>Você se cansa de procurar o caminho. Deu voltas e voltas, e saiu no mesmo lugar. Você perdeu.</p>
+        </div>
+        
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
